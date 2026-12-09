@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espetinho No Ponto | Delivery de Churrasco na Brasa</title>
+  <meta
+    name="description"
+    content="Cortes selecionados, tempero da casa e sabor autêntico de churrasco na brasa de carvão. Peça online ou agende sua entrega direto pelo WhatsApp. Cupom BRASA10 para 10% OFF!"
+  />
+  <meta name="theme-color" content="#0D0705" />
+
+  <!-- Open Graph / WhatsApp Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Espetinho No Ponto" />
+  <meta property="og:title" content="Espetinho No Ponto — Churrasco na Brasa no Delivery" />
+  <meta
+    property="og:description"
+    content="Espetinhos artesanais assados na brasa de carvão. Escolha o ponto da carne, agende sua entrega e peça direto pelo WhatsApp com frete grátis acima de R$ 80!"
+  />
+  <meta property="og:image" content="/images/hero-espetinhos.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230D0705'/%3E%3Cpath d='M32 10c2 9-6 14-6 23a11 11 0 0 0 22 0c0-7-4-12-4-17 5 4 9 11 9 17a21 21 0 1 1-42 0c0-8 6-16 14-23z' fill='%23EE3609'/%3E%3Cline x1='16' y1='48' x2='48' y2='16' stroke='%23FFA000' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Anton, Kaushan Script, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Google reCAPTCHA v2 Official Script -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  <script type="module" crossorigin src="/assets/main-CgUEDX3P.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/embers-D4vcFvff.js">
+  <link rel="stylesheet" crossorigin href="/assets/embers-KMYQc0AF.css">
+</head>
+<body class="bg-brasa-dark text-white font-sans antialiased selection:bg-fogo-red selection:text-white pb-20 md:pb-0">
+
+  <!-- ==================== 1. TOP BAR DE URGÊNCIA ==================== -->
+  <div class="bg-fogo-red text-white text-xs sm:text-sm font-semibold py-2.5 px-4 text-center relative z-50">
+    <button
+      type="button"
+      id="topbar-coupon-btn"
+      class="inline-flex flex-wrap items-center justify-center gap-1.5 hover:opacity-95 transition-opacity cursor-pointer"
+      aria-label="Copiar cupom BRASA10"
+    >
+      <svg class="w-4 h-4 text-ambar-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c.5 3-2 5-2 8a4 4 0 0 0 8 0c0-2.5-1.5-4.5-1.5-6.5 2 1.5 3.5 4 3.5 6.5a8 8 0 1 1-16 0c0-3 2-6 5-8" />
+      </svg>
+      <span><strong>FRETE GRÁTIS</strong> em pedidos acima de <strong>R$ 80</strong> • Use o cupom</span>
+      <span class="bg-brasa-dark/35 border border-white/40 px-2 py-0.5 rounded-md font-extrabold tracking-wider text-ambar-gold whitespace-nowrap">BRASA10</span>
+      <span>e ganhe <strong>10% OFF</strong> no primeiro pedido!</span>
+    </button>
+  </div>
+
+  <!-- ==================== 2. HEADER DINÂMICO (TRANSPARENTE -> GLASS CLARO) ==================== -->
+  <header id="site-header" class="site-header sticky top-0 left-0 right-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-2 sm:gap-4">
+        <!-- Logomarca Inline SVG com troca automática de cores no scroll -->
+        <a href="#inicio" class="flex items-center gap-2 sm:gap-3 shrink-0 group" aria-label="Espetinho No Ponto — Início">
+          <svg
+            class="w-8 h-8 sm:w-11 sm:h-11 shrink-0 transition-transform duration-300 group-hover:scale-105"
+            viewBox="0 0 48 48"
+            fill="none"
+            aria-hidden="true"
+          >
+            <rect x="2" y="2" width="44" height="44" rx="13" class="logo-accent" fill-opacity="0.16" />
+            <rect x="2.75" y="2.75" width="42.5" height="42.5" rx="12.25" stroke="currentColor" stroke-width="1.5" class="logo-accent" stroke-opacity="0.55" />
+            <path
+              d="M25.5 9.5c1 5.5-4 8.8-4 14.5a6.8 6.8 0 0 0 13.6 0c0-4.2-2.4-7.5-2.4-10.8 3.2 2.5 5.8 6.6 5.8 10.8a14.5 14.5 0 1 1-29 0c0-5.4 3.6-10.6 9-14.5 1.8 2.2 4.3 2.5 7 0z"
+              class="logo-accent"
+            />
+            <line x1="13" y1="35" x2="35" y2="13" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" class="logo-primary" />
+            <circle cx="19.5" cy="28.5" r="2.2" class="logo-primary" />
+            <circle cx="28.5" cy="19.5" r="2.2" class="logo-primary" />
+          </svg>
+          <span class="flex flex-col leading-none">
+            <span class="font-impact tracking-wider text-[15px] sm:text-xl whitespace-nowrap">
+              <span class="logo-primary">ESPETINHO</span>
+              <span class="logo-accent ml-1">NO PONTO</span>
+            </span>
+            <span class="logo-subtitle text-[9px] sm:text-[11px] uppercase tracking-[0.14em] sm:tracking-[0.2em] font-semibold mt-1 whitespace-nowrap">
+              Churrasco na Brasa
+            </span>
+          </span>
+        </a>
+
+        <!-- Navegação Desktop -->
+        <nav class="hidden lg:flex items-center gap-6 text-xs xl:text-sm font-bold uppercase tracking-wider" aria-label="Navegação principal">
+          <a href="#cardapio" class="header-nav-link whitespace-nowrap">Cardápio</a>
+          <a href="#combos" class="header-nav-link whitespace-nowrap">Combos</a>
+          <a href="#agendamento" class="header-nav-link whitespace-nowrap">Agendar</a>
+          <a href="#nossa-brasa" class="header-nav-link whitespace-nowrap">Nossa Brasa</a>
+          <a href="#delivery" class="header-nav-link whitespace-nowrap">Delivery</a>
+          <a href="#clube-vip" class="header-nav-link whitespace-nowrap">Clube VIP</a>
+        </nav>
+
+        <!-- Status em Tempo Real + CTA Pedir Agora + Mobile Menu Button -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <div
+            data-status-badge
+            class="header-status-pill hidden 2xl:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap"
+          >
+            <span class="relative flex h-2.5 w-2.5 shrink-0">
+              <span data-status-ping class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span data-status-dot class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            </span>
+            <span data-status-text class="whitespace-nowrap">Brasa acesa agora • Entrega em 30–45 min</span>
+          </div>
+
+          <button
+            type="button"
+            data-open-cart
+            class="relative inline-flex items-center gap-1.5 sm:gap-2 bg-fogo-red hover:bg-fogo-orange text-white px-2.5 sm:px-4 py-2 sm:py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow-fogo whitespace-nowrap transition-all active:scale-95"
+          >
+            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 0 0-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span class="uppercase tracking-wide font-extrabold whitespace-nowrap sm:hidden">Pedir</span>
+            <span class="uppercase tracking-wide font-extrabold whitespace-nowrap hidden sm:inline">Pedir Agora</span>
+            <span
+              id="header-cart-count"
+              class="bg-ambar-gold text-texto-escuro text-xs font-extrabold min-w-[20px] sm:min-w-[22px] h-[20px] sm:h-[22px] px-1 sm:px-1.5 rounded-full inline-flex items-center justify-center shadow"
+            >0</span>
+          </button>
+
+          <button
+            type="button"
+            id="mobile-menu-toggle"
+            class="header-mobile-toggle lg:hidden p-2 sm:p-2.5 rounded-xl border shrink-0"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-overlay" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden"></div>
+  <nav
+    id="mobile-nav-drawer"
+    class="fixed top-0 right-0 h-full w-80 max-w-[85vw] glass-dark z-50 hidden flex flex-col justify-between p-6"
+    aria-label="Menu Mobile"
+  >
+    <div>
+      <div class="flex items-center justify-between pb-5 border-b border-white/10">
+        <span class="font-impact tracking-wider text-xl text-white">
+          ESPETINHO <span class="text-ambar-gold">NO PONTO</span>
+        </span>
+        <button
+          type="button"
+          id="mobile-menu-close"
+          class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white"
+          aria-label="Fechar menu"
+        >✕</button>
+      </div>
+
+      <div data-status-badge class="mt-5 flex items-center gap-2 bg-brasa-dark/70 border border-ambar/25 px-3.5 py-2.5 rounded-xl text-xs text-white">
+        <span class="relative flex h-2.5 w-2.5 shrink-0">
+          <span data-status-ping class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span data-status-dot class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+        </span>
+        <span data-status-text class="leading-snug">Brasa acesa agora • Entrega em 30–45 min</span>
+      </div>
+
+      <ul class="mt-6 space-y-2 text-base font-bold uppercase tracking-wider">
+        <li><a href="#cardapio" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Cardápio</a></li>
+        <li><a href="#combos" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Combos</a></li>
+        <li><a href="#agendamento" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Agendar</a></li>
+        <li><a href="#nossa-brasa" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Nossa Brasa</a></li>
+        <li><a href="#delivery" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Delivery</a></li>
+        <li><a href="#clube-vip" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-white hover:text-ambar-gold whitespace-nowrap">Clube VIP</a></li>
+        <li><a href="/privacidade.html" class="block py-3 px-3 rounded-xl hover:bg-white/10 text-texto-secundario hover:text-ambar-gold text-sm whitespace-nowrap">Privacidade (LGPD)</a></li>
+      </ul>
+    </div>
+
+    <div class="pt-5 border-t border-white/10">
+      <button
+        type="button"
+        data-open-cart
+        data-close-mobile
+        class="w-full bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg py-3.5 rounded-xl shadow-fogo whitespace-nowrap"
+      >
+        Ver Meu Pedido
+      </button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ==================== SEÇÃO 1 — HERO (PRIMEIRA DOBRA COM VÍDEO DE COBERTURA) ==================== -->
+    <section
+      id="inicio"
+      class="relative bg-brasa-dark -mt-20 pt-32 sm:pt-36 lg:pt-44 pb-36 md:pb-24 lg:pb-32 min-h-[92svh] md:min-h-[86vh] lg:min-h-[92vh] flex items-start md:items-center overflow-hidden"
+    >
+      <!-- Vídeo Cinematográfico em Cobertura Total Centralizada (Desktop 16:9 / Mobile 9:16) -->
+      <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <video
+          id="hero-bg-video"
+          data-desktop-src="/videos/hero-brasa.mp4"
+          data-mobile-src="/videos/hero-brasa-mobile.mp4"
+          class="w-full h-full object-cover object-center"
+          autoplay
+          muted
+          loop
+          playsinline
+          webkit-playsinline
+          disablepictureinpicture
+          preload="auto"
+          poster="/images/hero-espetinhos.jpg"
+        >
+          <source src="/videos/hero-brasa.mp4" type="video/mp4" />
+        </video>
+        <!-- Camadas sutis de contraste: vertical no mobile (protege topo), horizontal no desktop (protege esquerda) -->
+        <div class="absolute inset-0 bg-gradient-to-b from-brasa-dark/88 via-brasa-dark/48 to-brasa-dark/25 md:bg-gradient-to-r md:from-brasa-dark/92 md:via-brasa-dark/55 md:to-brasa-dark/15"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-brasa-dark/90 via-transparent to-brasa-dark/50"></div>
+      </div>
+
+      <!-- Canvas de Partículas de Brasas -->
+      <canvas id="hero-embers-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-[1] opacity-75" aria-hidden="true"></canvas>
+
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Coluna Esquerda: Copy Principal -->
+          <div class="lg:col-span-7 text-left">
+            <p
+              data-hero-kicker
+              class="font-brush text-ambar-gold text-2xl sm:text-3xl text-brush-glow mb-3"
+            >
+              Caseiro, saboroso e feito na hora
+            </p>
+
+            <h1
+              data-split-heading
+              data-hero-title
+              class="font-impact uppercase tracking-wide text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.02] mb-6 drop-shadow-[0_6px_24px_rgba(0,0,0,0.65)]"
+            >
+              <span class="text-white">ESPETINHO </span><span class="text-ambar">NO PONTO</span>
+            </h1>
+
+            <p
+              data-hero-sub
+              class="text-white/90 text-base sm:text-lg max-w-md leading-relaxed mb-9 drop-shadow-[0_2px_12px_rgba(0,0,0,0.75)]"
+            >
+              Cortes selecionados, tempero da casa e aquele sabor inconfundível de churrasco na brasa de carvão. Chega quentinho, suculento e pronto pra matar sua fome.
+            </p>
+
+            <!-- Botões CTA -->
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="#cardapio"
+                data-hero-cta
+                data-magnetic
+                class="inline-flex items-center justify-center gap-2.5 bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg px-8 py-4 rounded-xl shadow-fogo whitespace-nowrap transition-colors"
+              >
+                <span>Ver Cardápio e Pedir</span>
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </a>
+
+              <a
+                href="#agendamento"
+                data-hero-cta
+                data-magnetic
+                class="inline-flex items-center justify-center gap-2.5 glass-dark hover:bg-ambar/15 border-ambar-gold/75 text-ambar-gold font-impact uppercase tracking-wider text-lg px-8 py-4 rounded-xl whitespace-nowrap transition-colors"
+              >
+                <span>Agendar Entrega</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Coluna Direita Livre para o Vídeo -->
+          <div class="hidden lg:block lg:col-span-5 pointer-events-none" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <!-- Carimbo Artesanal Giratório Visível no Hero em Tamanho Menor -->
+      <div
+        data-hero-visual
+        class="absolute bottom-6 left-4 md:left-auto md:bottom-auto md:top-28 md:right-8 lg:right-10 z-20 pointer-events-none"
+        aria-label="Selo Churrasco na Brasa Qualidade Garantida 100% Artesanal"
+      >
+        <svg class="w-16 h-16 sm:w-20 sm:h-20 text-ambar-gold drop-shadow-[0_10px_24px_rgba(0,0,0,0.75)]" viewBox="0 0 140 140">
+          <circle cx="70" cy="70" r="64" fill="rgba(13,7,5,0.82)" stroke="currentColor" stroke-width="2" />
+          <g id="artisanal-stamp-ring">
+            <defs>
+              <path id="stampCirclePath" d="M 70,70 m -50,0 a 50,50 0 1,1 100,0 a 50,50 0 1,1 -100,0" />
+            </defs>
+            <circle cx="70" cy="70" r="60" fill="none" stroke="currentColor" stroke-width="1.3" stroke-dasharray="3 3" opacity="0.72" />
+            <text
+              fill="currentColor"
+              font-family="Plus Jakarta Sans, sans-serif"
+              font-weight="800"
+              font-size="6.45"
+              letter-spacing="1.0"
+            >
+              <textPath href="#stampCirclePath" startOffset="0%" textLength="302">
+                CHURRASCO NA BRASA • QUALIDADE GARANTIDA • 100% ARTESANAL •
+              </textPath>
+            </text>
+          </g>
+          <circle cx="70" cy="70" r="35" fill="none" stroke="currentColor" stroke-width="1.4" opacity="0.85" />
+          <text x="70" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Anton, sans-serif" font-size="18">100%</text>
+          <text x="70" y="82" text-anchor="middle" fill="#FFB703" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="9" letter-spacing="0.8">
+            ARTESANAL
+          </text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 2 — FAIXA DE DIFERENCIAIS (#EE3609) ==================== -->
+    <section
+      id="diferenciais"
+      class="relative bg-gradient-to-b from-[#EE3609] via-[#E13107] to-[#CC2905] text-white py-16 lg:py-20 border-y border-amber-300/25 z-10 overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 bg-[radial-gradient(ellipse_70%_80%_at_50%_0%,rgba(255,183,3,0.16),transparent_65%)] pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6 items-stretch">
+          <!-- Card 01 -->
+          <article data-diff-card class="glass-ember rounded-2xl p-6 sm:p-7 h-full flex flex-col">
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div data-diff-icon class="w-12 h-12 rounded-2xl bg-brasa-dark/35 border border-white/20 flex items-center justify-center shrink-0 shadow-inner">
+                <svg class="w-6 h-6 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c.5 3-2 5-2 8a4 4 0 0 0 8 0c0-2.5-1.5-4.5-1.5-6.5 2 1.5 3.5 4 3.5 6.5a8 8 0 1 1-16 0c0-3 2-6 5-8" />
+                </svg>
+              </div>
+              <span class="font-impact text-2xl text-white/25 tracking-wider select-none">01</span>
+            </div>
+            <h3 class="font-impact uppercase tracking-wide text-xl text-white leading-snug mb-3">
+              Assado na Brasa de Verdade
+            </h3>
+            <div class="w-9 h-0.5 bg-ambar-gold/80 rounded-full mb-3.5" aria-hidden="true"></div>
+            <p class="text-sm text-white/90 leading-relaxed flex-1">
+              Nada de chapa elétrica: fogo no carvão para garantir crocância por fora e suculência por dentro.
+            </p>
+          </article>
+
+          <!-- Card 02 -->
+          <article data-diff-card class="glass-ember rounded-2xl p-6 sm:p-7 h-full flex flex-col">
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div data-diff-icon class="w-12 h-12 rounded-2xl bg-brasa-dark/35 border border-white/20 flex items-center justify-center shrink-0 shadow-inner">
+                <svg class="w-6 h-6 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 3h6l1 4H8l1-4zm-1 4h8l1.5 11a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2L8 7zm4 4v5m-2-3h4" />
+                </svg>
+              </div>
+              <span class="font-impact text-2xl text-white/25 tracking-wider select-none">02</span>
+            </div>
+            <h3 class="font-impact uppercase tracking-wide text-xl text-white leading-snug mb-3">
+              Tempero Artesanal da Casa
+            </h3>
+            <div class="w-9 h-0.5 bg-ambar-gold/80 rounded-full mb-3.5" aria-hidden="true"></div>
+            <p class="text-sm text-white/90 leading-relaxed flex-1">
+              Cortes frescos marinados diariamente com sal de parrilla, ervas e zero conservantes.
+            </p>
+          </article>
+
+          <!-- Card 03 -->
+          <article data-diff-card class="glass-ember rounded-2xl p-6 sm:p-7 h-full flex flex-col">
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div data-diff-icon class="w-12 h-12 rounded-2xl bg-brasa-dark/35 border border-white/20 flex items-center justify-center shrink-0 shadow-inner">
+                <svg class="w-6 h-6 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 20L20 4M7 13l4 4M10 10l4 4M13 7l4 4" />
+                </svg>
+              </div>
+              <span class="font-impact text-2xl text-white/25 tracking-wider select-none">03</span>
+            </div>
+            <h3 class="font-impact uppercase tracking-wide text-xl text-white leading-snug mb-3">
+              Você Escolhe o Ponto
+            </h3>
+            <div class="w-9 h-0.5 bg-ambar-gold/80 rounded-full mb-3.5" aria-hidden="true"></div>
+            <p class="text-sm text-white/90 leading-relaxed flex-1">
+              Mal passado, ao ponto ou bem passado — do jeitinho que você gosta na sua churrasqueira.
+            </p>
+          </article>
+
+          <!-- Card 04 -->
+          <article data-diff-card class="glass-ember rounded-2xl p-6 sm:p-7 h-full flex flex-col">
+            <div class="flex items-center justify-between gap-3 mb-5">
+              <div data-diff-icon class="w-12 h-12 rounded-2xl bg-brasa-dark/35 border border-white/20 flex items-center justify-center shrink-0 shadow-inner">
+                <svg class="w-6 h-6 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="1.9" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1m8-1a1 1 0 0 1-1 1H9m4-1V8a1 1 0 0 1 1-1h2.586a1 1 0 0 1 .707.293l3.414 3.414a1 1 0 0 1 .293.707V16a1 1 0 0 1-1 1h-1m-6-1a1 1 0 0 0 1 1h1M5 17a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0m6 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0" />
+                </svg>
+              </div>
+              <span class="font-impact text-2xl text-white/25 tracking-wider select-none">04</span>
+            </div>
+            <h3 class="font-impact uppercase tracking-wide text-xl text-white leading-snug mb-3">
+              Chega Quentinho na Sua Mesa
+            </h3>
+            <div class="w-9 h-0.5 bg-ambar-gold/80 rounded-full mb-3.5" aria-hidden="true"></div>
+            <p class="text-sm text-white/90 leading-relaxed flex-1">
+              Embalagem térmica selada que preserva o calor, o aroma defumado e o ponto da carne.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 3 — CARDÁPIO INTERATIVO (#cardapio) ==================== -->
+    <section id="cardapio" class="bg-wood-texture text-texto-escuro py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Cabeçalho -->
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span data-scroll-kicker class="font-brush text-fogo-red text-3xl sm:text-4xl block mb-1">
+            Direto da grelha pra sua mesa
+          </span>
+          <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-texto-escuro tracking-wide mb-4">
+            ESCOLHA SEUS ESPETINHOS
+          </h2>
+          <p class="text-texto-mutedLight text-sm sm:text-base leading-relaxed">
+            Escolha o sabor, defina o ponto da carne e complete com nossos acompanhamentos caseiros.
+          </p>
+        </div>
+
+        <!-- Filtros de Categoria + Busca -->
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-10">
+          <div id="category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Categorias do cardápio"></div>
+
+          <div class="relative w-full lg:w-80 shrink-0">
+            <svg class="w-5 h-5 text-texto-mutedLight/60 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0z" />
+            </svg>
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Buscar por picanha, queijo coalho, combos..."
+              aria-label="Buscar itens no cardápio"
+              class="w-full pl-11 pr-4 py-3 rounded-xl glass-light text-texto-escuro placeholder:text-texto-mutedLight/60 focus:outline-none focus:ring-2 focus:ring-fogo-red text-sm font-medium"
+            />
+          </div>
+        </div>
+
+        <!-- Grid de Produtos -->
+        <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+
+        <!-- Estado de Busca Vazia -->
+        <div id="empty-search" class="hidden text-center py-16 glass-light rounded-3xl max-w-lg mx-auto">
+          <p class="font-impact text-2xl text-texto-escuro mb-2">Nenhum espetinho encontrado para essa busca.</p>
+          <p class="text-sm text-texto-mutedLight mb-5">Tente outro termo ou explore todas as categorias da nossa grelha.</p>
+          <button
+            type="button"
+            id="reset-filters-btn"
+            class="bg-fogo-red hover:bg-fogo-orange text-white font-bold text-sm px-6 py-2.5 rounded-xl whitespace-nowrap transition-colors"
+          >
+            Ver todo o cardápio
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 4 — COMBOS & BANNER DE CUPOM (#combos) ==================== -->
+    <section id="combos" class="bg-brasa-dark py-24 lg:py-32 relative overflow-hidden border-t border-white/10">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,rgba(238,54,9,0.22),transparent_58%)] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span data-scroll-kicker class="font-brush text-ambar-gold text-3xl sm:text-4xl block mb-1">
+            Economize no churrasco
+          </span>
+          <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-white tracking-wide">
+            COMBOS PRA DIVIDIR (OU NÃO)
+          </h2>
+        </div>
+
+        <!-- 3 Cards de Combos -->
+        <div id="combos-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-14"></div>
+
+        <!-- Banner Promocional de Cupom em Glassmorphism -->
+        <div
+          id="coupon-banner"
+          class="glass-dark rounded-3xl p-7 sm:p-10 relative overflow-hidden border-fogo-red/45"
+        >
+          <div class="absolute inset-0 bg-gradient-to-r from-fogo-red/30 via-fogo-orange/20 to-ambar/25 pointer-events-none" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="text-center md:text-left">
+              <h3 class="font-impact uppercase text-3xl sm:text-4xl text-white tracking-wide mb-2">
+                PRIMEIRA VEZ NA NOSSA BRASA?
+              </h3>
+              <p class="text-texto-secundario text-sm sm:text-base font-medium">
+                Ganhe 10% OFF hoje usando o cupom <strong class="bg-ambar-gold/20 text-ambar-gold border border-ambar/40 px-2.5 py-0.5 rounded-md font-extrabold">BRASA10</strong> no seu carrinho.
+              </p>
+            </div>
+            <button
+              type="button"
+              id="banner-coupon-btn"
+              data-magnetic
+              class="shrink-0 bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg px-8 py-4 rounded-xl shadow-fogo whitespace-nowrap transition-all active:scale-95"
+            >
+              Copiar Cupom BRASA10
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 5 — AGENDAMENTO DE ENTREGA (#agendamento) ==================== -->
+    <section id="agendamento" class="bg-brasa-mid py-24 lg:py-32 relative overflow-hidden border-t border-white/10">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_15%_50%,rgba(255,160,0,0.12),transparent_55%)] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- Coluna Esquerda: Explicação + 3 Passos -->
+          <div class="lg:col-span-5">
+            <span data-scroll-kicker class="font-brush text-ambar-gold text-3xl sm:text-4xl block mb-1">
+              Planeje seu churrasco
+            </span>
+            <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-white tracking-wide mb-4">
+              AGENDE SUA ENTREGA NA BRASA
+            </h2>
+            <p class="text-texto-secundario text-sm sm:text-base leading-relaxed mb-9">
+              Vai receber visitas ou quer garantir o jantar sem fila? Escolha a data e o horário — a gente acende a brasa pra entregar pontualmente.
+            </p>
+
+            <div class="space-y-4">
+              <div data-schedule-step class="glass-dark rounded-2xl p-4 flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-fogo-red/20 border border-fogo-red/50 text-ambar-gold font-impact text-lg flex items-center justify-center shrink-0">01</span>
+                <div>
+                  <h3 class="font-bold text-white text-sm mb-0.5">Escolha Data e Janela de Horário</h3>
+                  <p class="text-xs text-texto-secundario leading-relaxed">Atendemos de Terça a Domingo, com entregas pontuais das 18h30 às 23h00.</p>
+                </div>
+              </div>
+
+              <div data-schedule-step class="glass-dark rounded-2xl p-4 flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-fogo-red/20 border border-fogo-red/50 text-ambar-gold font-impact text-lg flex items-center justify-center shrink-0">02</span>
+                <div>
+                  <h3 class="font-bold text-white text-sm mb-0.5">Vincule ao Seu Carrinho ou Evento</h3>
+                  <p class="text-xs text-texto-secundario leading-relaxed">Seu horário fica salvo no carrinho e vai automaticamente formatado no pedido do WhatsApp.</p>
+                </div>
+              </div>
+
+              <div data-schedule-step class="glass-dark rounded-2xl p-4 flex items-start gap-4">
+                <span class="w-9 h-9 rounded-xl bg-fogo-red/20 border border-fogo-red/50 text-ambar-gold font-impact text-lg flex items-center justify-center shrink-0">03</span>
+                <div>
+                  <h3 class="font-bold text-white text-sm mb-0.5">Assado Minutos Antes de Sair</h3>
+                  <p class="text-xs text-texto-secundario leading-relaxed">Seus espetinhos só vão para o carvão no momento exato para chegarem fumegando.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Painel Interativo Glassmorphism -->
+          <div data-schedule-panel class="lg:col-span-7 glass-dark rounded-3xl p-6 sm:p-8 space-y-6">
+            <!-- Tipo de Recebimento -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2.5">
+                Como deseja receber?
+              </label>
+              <div class="flex gap-3">
+                <button type="button" data-schedule-type="Delivery em Casa">Delivery em Casa</button>
+                <button type="button" data-schedule-type="Retirada no Balcão">Retirada no Balcão</button>
+              </div>
+            </div>
+
+            <!-- Data e Estimativa de Pessoas -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="schedule-date" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                  Data do Churrasco
+                </label>
+                <input
+                  id="schedule-date"
+                  type="date"
+                  class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-ambar-gold"
+                />
+                <p id="schedule-monday-alert" class="hidden mt-2 text-xs text-fogo-orange font-semibold bg-fogo-red/15 border border-fogo-red/40 rounded-lg px-3 py-2 flex items-start gap-2">
+                  <svg class="w-4 h-4 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" />
+                    <path stroke-linecap="round" d="M12 8v4m0 4h.01" />
+                  </svg>
+                  <span>Às segundas-feiras nossa brasa descansa! Escolha qualquer data de Terça a Domingo.</span>
+                </p>
+              </div>
+
+              <div>
+                <label for="schedule-guests" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                  Quantas pessoas?
+                </label>
+                <select
+                  id="schedule-guests"
+                  class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-ambar-gold"
+                >
+                  <option value="1–2 pessoas">1–2 pessoas (Jantar a dois)</option>
+                  <option value="3–4 pessoas" selected>3–4 pessoas (Família / Jogo)</option>
+                  <option value="5–8 pessoas">5–8 pessoas (Reunião em casa)</option>
+                  <option value="Evento 10+ pessoas">Evento / Festa (10+ pessoas)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Janelas de Horário -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2.5">
+                Escolha o Horário da Entrega / Retirada
+              </label>
+              <div id="schedule-time-slots" class="grid grid-cols-3 sm:grid-cols-5 gap-2.5"></div>
+            </div>
+
+            <!-- Resumo Vivo -->
+            <div class="bg-brasa-dark/70 border border-ambar/25 rounded-2xl px-4 py-3.5 text-xs sm:text-sm text-texto-secundario">
+              <span id="schedule-live-summary"></span>
+            </div>
+
+            <!-- CTAs do Agendador -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+              <button
+                type="button"
+                id="schedule-confirm-cart-btn"
+                class="bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-base py-4 px-5 rounded-xl shadow-fogo whitespace-nowrap transition-all active:scale-95"
+              >
+                Confirmar Agendamento no Carrinho
+              </button>
+              <button
+                type="button"
+                id="schedule-event-whatsapp-btn"
+                class="bg-emerald-600/90 hover:bg-emerald-500 text-white font-impact uppercase tracking-wider text-base py-4 px-5 rounded-xl whitespace-nowrap transition-all active:scale-95"
+              >
+                Reservar Evento no WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 6 — NOSSA BRASA & PROVA SOCIAL (#nossa-brasa) ==================== -->
+    <section id="nossa-brasa" class="bg-smoky-brasa py-24 lg:py-36 border-t border-white/10 relative overflow-hidden">
+      <!-- Fundo Defumado com Parallax -->
+      <div class="absolute inset-0 overflow-hidden pointer-events-none" aria-hidden="true">
+        <img
+          data-brasa-parallax
+          src="/images/nossa-brasa.jpg"
+          alt=""
+          loading="lazy"
+          class="w-full h-[120%] -top-[10%] relative object-cover opacity-20 mix-blend-luminosity"
+        />
+        <div class="absolute inset-0 bg-gradient-to-b from-brasa-dark/85 via-brasa-mid/75 to-brasa-dark"></div>
+      </div>
+
+      <!-- Canvas de Brasas da Seção Nossa Brasa -->
+      <canvas id="brasa-embers-canvas" class="absolute inset-0 w-full h-full pointer-events-none z-0" aria-hidden="true"></canvas>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16">
+          <div class="lg:col-span-7">
+            <span data-scroll-kicker class="font-brush text-ambar-gold text-3xl sm:text-4xl block mb-1">
+              Tradição em cada espeto
+            </span>
+            <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-white tracking-wide mb-5">
+              CHURRASCO DE QUALIDADE, SÓ AQUI
+            </h2>
+            <p class="text-texto-secundario text-base sm:text-lg leading-relaxed max-w-2xl">
+              A gente acredita que churrasco bom não precisa esperar o domingo. Na <strong class="text-ambar-gold">ESPETINHO NO PONTO</strong>, cada espeto é montado à mão, assado sob demanda no carvão em brasa e embalado para chegar na sua casa exatamente como saiu da grelha: quente, suculento e cheio de sabor.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded-3xl overflow-hidden border border-ambar/35 shadow-glassDark aspect-[16/10]">
+              <img
+                src="/images/nossa-brasa.jpg"
+                alt="Grelha artesanal em brasa viva com espetinhos de picanha, frango com bacon, queijo coalho e pão de alho"
+                loading="lazy"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Cards de Depoimentos em Glassmorphism (sem círculos de iniciais) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article data-testimonial-card class="glass-dark glass-dark-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambar-gold mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="text-white/90 text-sm sm:text-base leading-relaxed mb-6">
+                "Pedi a picanha no ponto e chegou realmente no ponto, quentinha e muito macia. O pão de alho é viciante!"
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-white/10 pt-4">
+              <span class="font-bold text-sm text-white">Lucas M.</span>
+              <span class="text-xs text-ambar-gold font-semibold">Pedido via Site</span>
+            </div>
+          </article>
+
+          <article data-testimonial-card class="glass-dark glass-dark-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambar-gold mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="text-white/90 text-sm sm:text-base leading-relaxed mb-6">
+                "Salvou nosso sábado à noite! O Combo Galera serviu super bem 4 pessoas e o vinagrete chegou super fresquinho."
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-white/10 pt-4">
+              <span class="font-bold text-sm text-white">Camila R.</span>
+              <span class="text-xs text-emerald-400 font-semibold">Pedido via WhatsApp</span>
+            </div>
+          </article>
+
+          <article data-testimonial-card class="glass-dark glass-dark-hover rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-ambar-gold mb-4" aria-label="Avaliação 5 de 5 estrelas">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <p class="text-white/90 text-sm sm:text-base leading-relaxed mb-6">
+                "Melhor queijo coalho da região. Entrega super rápida e embalagem super caprichada."
+              </p>
+            </div>
+            <div class="flex items-center justify-between border-t border-white/10 pt-4">
+              <span class="font-bold text-sm text-white">Rafael T.</span>
+              <span class="text-xs text-ambar-gold font-semibold">Pedido via Site</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 7 — DELIVERY E CANAIS (#delivery) ==================== -->
+    <section id="delivery" class="relative bg-brasa-dark py-28 lg:py-36 border-t border-white/10 overflow-hidden">
+      <!-- Iluminação ambiente de brasa -->
+      <div
+        class="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_18%_30%,rgba(238,54,9,0.16),transparent_65%),radial-gradient(ellipse_55%_45%_at_85%_75%,rgba(255,160,0,0.1),transparent_65%)] pointer-events-none"
+        aria-hidden="true"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <!-- Cabeçalho Editorial Assimétrico -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-14 lg:mb-16">
+          <div class="max-w-2xl">
+            <span data-scroll-kicker class="font-brush text-ambar-gold text-3xl sm:text-4xl block mb-1">
+              Peça de onde estiver
+            </span>
+            <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-white tracking-wide mb-4">
+              PEDE NO DELIVERY
+            </h2>
+            <p class="text-texto-secundario text-sm sm:text-base leading-relaxed">
+              Peça direto pelo site com preços exclusivos e frete grátis acima de R$ 80, ou chame no WhatsApp.
+            </p>
+          </div>
+
+          <!-- Métricas de Logística (Tipografia limpa, sem excesso de selos) -->
+          <div class="grid grid-cols-3 gap-6 sm:gap-8 lg:border-l lg:border-white/10 lg:pl-8 shrink-0">
+            <div>
+              <span class="block font-impact text-2xl sm:text-3xl text-ambar-gold tracking-wide whitespace-nowrap">30–45 min</span>
+              <span class="block text-[11px] uppercase tracking-wider text-texto-secundario font-semibold mt-0.5">Entrega média</span>
+            </div>
+            <div>
+              <span class="block font-impact text-2xl sm:text-3xl text-white tracking-wide whitespace-nowrap">R$ 80+</span>
+              <span class="block text-[11px] uppercase tracking-wider text-texto-secundario font-semibold mt-0.5">Frete grátis</span>
+            </div>
+            <div>
+              <span class="block font-impact text-2xl sm:text-3xl text-white tracking-wide whitespace-nowrap">~20 min</span>
+              <span class="block text-[11px] uppercase tracking-wider text-texto-secundario font-semibold mt-0.5">Retirada balcão</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento Grid Editorial (7 + 5 colunas) -->
+        <div data-reveal-pair class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-7 mb-7">
+          <!-- CARD PRINCIPAL (7 COLUNAS): WHATSAPP DIRETO & PEDIDO SEM TAXAS -->
+          <div
+            data-reveal-left
+            class="lg:col-span-7 glass-dark glass-dark-hover rounded-3xl p-7 sm:p-9 lg:p-10 relative overflow-hidden flex flex-col justify-between border-emerald-500/30"
+          >
+            <div
+              class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-emerald-500/12 blur-3xl pointer-events-none"
+              aria-hidden="true"
+            ></div>
+            <div
+              class="absolute -bottom-24 -left-20 w-64 h-64 rounded-full bg-fogo-red/14 blur-3xl pointer-events-none"
+              aria-hidden="true"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-7">
+                <div class="inline-flex items-center gap-2.5 text-emerald-400">
+                  <span class="w-10 h-10 rounded-2xl bg-emerald-500/15 border border-emerald-400/35 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 text-emerald-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zm-8.46 18.33h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.73.98 1-3.64-.23-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.22 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="block text-xs font-extrabold uppercase tracking-[0.16em] text-emerald-400">
+                      Canal Oficial • Atendimento Direto
+                    </span>
+                    <span class="block text-xs text-texto-secundario">Atendimento rápido no WhatsApp</span>
+                  </div>
+                </div>
+
+                <span class="text-[11px] font-bold uppercase tracking-wider text-ambar-gold bg-ambar/12 border border-ambar/30 px-3 py-1 rounded-full whitespace-nowrap">
+                  Melhor preço garantido
+                </span>
+              </div>
+
+              <!-- Número em Destaque + Copiar -->
+              <div class="flex flex-wrap items-center gap-4 mb-6">
+                <p class="font-impact text-4xl sm:text-5xl text-white tracking-wide leading-none">
+                  (00) 00000-0000
+                </p>
+                <button
+                  type="button"
+                  data-copy-text="(00) 00000-0000"
+                  data-copy-label="Telefone (00) 00000-0000 copiado!"
+                  class="inline-flex items-center gap-1.5 text-xs font-bold text-texto-secundario hover:text-ambar-gold bg-white/5 hover:bg-white/10 border border-white/12 px-3 py-1.5 rounded-lg whitespace-nowrap transition-colors"
+                >
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span>Copiar</span>
+                </button>
+              </div>
+
+              <p class="text-sm sm:text-base text-texto-secundario leading-relaxed max-w-xl mb-8">
+                Monte seu pedido direto pelo site ou chame nossa equipe no WhatsApp. Sem taxas ocultas de aplicativos, com prioridade na grelha e atendimento humano de verdade.
+              </p>
+
+              <!-- 3 Vantagens do Pedido Direto -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-8">
+                <div class="bg-brasa-dark/65 border border-white/10 rounded-2xl p-4">
+                  <span class="block text-ambar-gold font-extrabold text-xs uppercase tracking-wider mb-1">Sem taxas de app</span>
+                  <p class="text-xs text-texto-secundario leading-relaxed">Valores diretos da churrasqueira, até 18% mais econômico.</p>
+                </div>
+                <div class="bg-brasa-dark/65 border border-white/10 rounded-2xl p-4">
+                  <span class="block text-ambar-gold font-extrabold text-xs uppercase tracking-wider mb-1">Cupom BRASA10</span>
+                  <p class="text-xs text-texto-secundario leading-relaxed">10% OFF imediato no seu primeiro pedido pelo site.</p>
+                </div>
+                <div class="bg-brasa-dark/65 border border-white/10 rounded-2xl p-4">
+                  <span class="block text-ambar-gold font-extrabold text-xs uppercase tracking-wider mb-1">Ponto garantido</span>
+                  <p class="text-xs text-texto-secundario leading-relaxed">Comunicação direta com o churrasqueiro para cada espeto.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- CTAs do Card Principal -->
+            <div class="relative z-10 flex flex-col sm:flex-row gap-3.5 pt-2">
+              <button
+                type="button"
+                data-whatsapp-quick
+                data-magnetic
+                class="flex-1 inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-impact uppercase tracking-wider text-lg py-4 px-6 rounded-xl shadow-[0_12px_30px_-6px_rgba(16,185,129,0.45)] whitespace-nowrap transition-all active:scale-95"
+              >
+                <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.28-1.65a11.88 11.88 0 0 0 5.78 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42z" />
+                </svg>
+                <span>Pedir pelo WhatsApp</span>
+              </button>
+
+              <button
+                type="button"
+                data-open-cart
+                class="inline-flex items-center justify-center gap-2 bg-white/8 hover:bg-white/14 border border-white/15 hover:border-ambar/50 text-white font-impact uppercase tracking-wider text-base py-4 px-6 rounded-xl whitespace-nowrap transition-all"
+              >
+                <span>Abrir Sacola</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- COLUNA DIREITA (5 COLUNAS): ENDEREÇO/HORÁRIOS + APPS PARCEIROS -->
+          <div data-reveal-right class="lg:col-span-5 flex flex-col gap-6">
+            <!-- Bloco 1: Retirada no Balcão & Funcionamento -->
+            <div class="glass-dark glass-dark-hover rounded-3xl p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <div class="flex items-start justify-between gap-4 mb-5">
+                  <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-2xl bg-fogo-red/18 border border-fogo-red/40 flex items-center justify-center shrink-0">
+                      <svg class="w-5 h-5 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z" />
+                        <circle cx="12" cy="10" r="2.5" />
+                      </svg>
+                    </span>
+                    <div>
+                      <span class="block text-xs font-extrabold uppercase tracking-[0.16em] text-ambar-gold">Retirada &amp; Unidade</span>
+                      <span class="block text-xs text-texto-secundario">Retirada no balcão disponível</span>
+                    </div>
+                  </div>
+                </div>
+
+                <p class="text-base font-bold text-white leading-snug mb-3">
+                  Rua da Brasa, 245 — Centro
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3 mb-6">
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Rua+da+Brasa+245+Centro"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-1.5 text-xs font-bold text-ambar-gold hover:text-white transition-colors whitespace-nowrap"
+                  >
+                    <span>Abrir no Google Maps</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <span class="text-white/20" aria-hidden="true">|</span>
+                  <button
+                    type="button"
+                    data-copy-text="Rua da Brasa, 245 — Centro"
+                    data-copy-label="Endereço copiado!"
+                    class="text-xs font-semibold text-texto-secundario hover:text-white transition-colors whitespace-nowrap"
+                  >
+                    Copiar endereço
+                  </button>
+                </div>
+              </div>
+
+              <!-- Grade de Horários -->
+              <div class="border-t border-white/10 pt-5 space-y-2.5 text-xs sm:text-sm">
+                <div class="flex items-center justify-between gap-4">
+                  <span class="text-texto-secundario">Terça a Domingo</span>
+                  <span class="font-bold text-white whitespace-nowrap">18h às 23h30</span>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <span class="text-texto-secundario">Segunda-feira</span>
+                  <span class="font-semibold text-texto-secundario whitespace-nowrap">Fechado (manutenção da brasa)</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bloco 2: Também Estamos nos Apps -->
+            <div class="glass-dark glass-dark-hover rounded-3xl p-7">
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="text-xs font-extrabold uppercase tracking-[0.16em] text-ambar-gold">
+                  Também estamos nos apps:
+                </span>
+                <span class="text-[11px] text-texto-secundario">Delivery parceiro</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 mb-4">
+                <div class="group flex items-center gap-3 px-3.5 py-3 rounded-2xl bg-brasa-dark/75 border border-white/10 hover:border-red-500/50 transition-colors">
+                  <span class="w-8 h-8 rounded-xl bg-red-500/15 border border-red-500/35 text-red-400 flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 13c2.2 3.4 5.5 5 9.2 4.6 2.1-.2 3.8-1.1 4.8-2.6" />
+                      <path d="M16 14.5l3.2.5-.6 3.1" />
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <span class="block font-extrabold text-sm text-white leading-none">iFood</span>
+                    <span class="block text-[11px] text-texto-secundario mt-1 truncate">Super Restaurante</span>
+                  </div>
+                </div>
+
+                <div class="group flex items-center gap-3 px-3.5 py-3 rounded-2xl bg-brasa-dark/75 border border-white/10 hover:border-orange-400/50 transition-colors">
+                  <span class="w-8 h-8 rounded-xl bg-orange-500/15 border border-orange-400/35 text-orange-400 flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" />
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <span class="block font-extrabold text-sm text-white leading-none">Rappi</span>
+                    <span class="block text-[11px] text-texto-secundario mt-1 truncate">Entrega Turbo</span>
+                  </div>
+                </div>
+
+                <div class="group flex items-center gap-3 px-3.5 py-3 rounded-2xl bg-brasa-dark/75 border border-white/10 hover:border-purple-400/50 transition-colors">
+                  <span class="w-8 h-8 rounded-xl bg-purple-500/15 border border-purple-400/35 text-purple-300 flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M6 8h12l-1 12H7L6 8z" />
+                      <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <span class="block font-extrabold text-sm text-white leading-none">aiqfome</span>
+                    <span class="block text-[11px] text-texto-secundario mt-1 truncate">Cardápio completo</span>
+                  </div>
+                </div>
+
+                <div class="group flex items-center gap-3 px-3.5 py-3 rounded-2xl bg-brasa-dark/75 border border-white/10 hover:border-emerald-400/50 transition-colors">
+                  <span class="w-8 h-8 rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-emerald-400 flex items-center justify-center shrink-0">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <circle cx="12" cy="12" r="8" />
+                      <path d="M9 12h6M12 9v6" />
+                    </svg>
+                  </span>
+                  <div class="min-w-0">
+                    <span class="block font-extrabold text-sm text-white leading-none">Uber Eats</span>
+                    <span class="block text-[11px] text-texto-secundario mt-1 truncate">Entrega parceira</span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-xs text-texto-secundario leading-relaxed">
+                Dica: pedindo direto pelo site você aproveita o cupom <strong class="text-ambar-gold">BRASA10</strong> e frete grátis acima de R$ 80.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faixa Horizontal de Padrão de Entrega -->
+        <div class="glass-dark rounded-3xl p-6 sm:p-7 grid grid-cols-1 md:grid-cols-3 gap-6 md:divide-x md:divide-white/10">
+          <div class="flex items-start gap-4">
+            <span class="font-impact text-xl text-ambar-gold leading-none pt-0.5">01</span>
+            <div>
+              <h3 class="font-bold text-sm text-white mb-1">Assado sob demanda</h3>
+              <p class="text-xs text-texto-secundario leading-relaxed">Seu espeto só vai para o carvão após a confirmação — nunca requentado.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 md:pl-6">
+            <span class="font-impact text-xl text-ambar-gold leading-none pt-0.5">02</span>
+            <div>
+              <h3 class="font-bold text-sm text-white mb-1">Embalagem térmica selada</h3>
+              <p class="text-xs text-texto-secundario leading-relaxed">Proteção térmica que mantém a crosta dourada, o calor e a suculência.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 md:pl-6">
+            <span class="font-impact text-xl text-ambar-gold leading-none pt-0.5">03</span>
+            <div>
+              <h3 class="font-bold text-sm text-white mb-1">Pagamento sem complicação</h3>
+              <p class="text-xs text-texto-secundario leading-relaxed">Aceitamos Pix, cartão de crédito/débito na entrega e dinheiro com troco.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SEÇÃO 8 — CLUBE VIP & CAPTAÇÃO DE LEADS (#clube-vip) ==================== -->
+    <section id="clube-vip" class="bg-brasa-mid py-24 lg:py-32 border-t border-white/10 relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(circle_at_80%_40%,rgba(238,54,9,0.2),transparent_55%)] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div data-reveal-pair class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Coluna Esquerda: Copy VIP -->
+          <div data-reveal-left class="lg:col-span-5">
+            <span data-scroll-kicker class="font-brush text-ambar-gold text-3xl sm:text-4xl block mb-1">
+              Ofertas quentes no seu WhatsApp
+            </span>
+            <h2 data-split-heading class="font-impact uppercase text-4xl sm:text-5xl text-white tracking-wide mb-4">
+              ENTRE PARA O CLUBE DA BRASA
+            </h2>
+            <p class="text-texto-secundario text-sm sm:text-base leading-relaxed mb-8">
+              Cadastre-se para receber cupons exclusivos toda sexta-feira, novidades do cardápio e condições especiais para eventos.
+            </p>
+
+            <ul class="space-y-3.5 text-sm text-white/90">
+              <li class="flex items-center gap-3">
+                <span class="w-6 h-6 rounded-full bg-ambar/20 text-ambar-gold flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </span>
+                <span>Cupons secretos toda sexta-feira direto no WhatsApp</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-6 h-6 rounded-full bg-ambar/20 text-ambar-gold flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </span>
+                <span>Acesso antecipado aos novos cortes especiais da casa</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-6 h-6 rounded-full bg-ambar/20 text-ambar-gold flex items-center justify-center shrink-0">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </span>
+                <span>Orçamentos personalizados para festas, jogos e confraternizações</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coluna Direita: Formulário Glassmorphism com Google reCAPTCHA -->
+          <div data-reveal-right class="lg:col-span-7 glass-dark rounded-3xl p-6 sm:p-8 lg:p-9">
+            <form id="vip-lead-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="vip-name" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                    Nome Completo *
+                  </label>
+                  <input
+                    id="vip-name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    placeholder="Seu nome completo"
+                    class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+                  />
+                </div>
+
+                <div>
+                  <label for="vip-whatsapp" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                    WhatsApp com DDD *
+                  </label>
+                  <input
+                    id="vip-whatsapp"
+                    name="whatsapp"
+                    type="tel"
+                    required
+                    autocomplete="tel"
+                    placeholder="(00) 00000-0000"
+                    class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="vip-email" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                    E-mail *
+                  </label>
+                  <input
+                    id="vip-email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                    placeholder="voce@email.com"
+                    class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+                  />
+                </div>
+
+                <div>
+                  <label for="vip-interest" class="block text-xs font-bold uppercase tracking-wider text-ambar-gold mb-2">
+                    O que você mais curte?
+                  </label>
+                  <select
+                    id="vip-interest"
+                    name="interest"
+                    class="w-full bg-brasa-dark/80 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-ambar-gold"
+                  >
+                    <option value="Cupons de Delivery">Cupons de Delivery</option>
+                    <option value="Combos de Fim de Semana">Combos de Fim de Semana</option>
+                    <option value="Churrasco para Eventos/Festas">Churrasco para Eventos/Festas</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Consentimento LGPD -->
+              <label class="flex items-start gap-3 cursor-pointer text-xs text-texto-secundario leading-relaxed">
+                <input
+                  id="vip-lgpd"
+                  type="checkbox"
+                  required
+                  class="mt-0.5 w-4 h-4 rounded accent-fogo-red shrink-0"
+                />
+                <span>
+                  Li e concordo com a
+                  <a href="/privacidade.html" class="text-ambar-gold underline hover:text-white font-semibold">Política de Privacidade</a>
+                  para receber ofertas da Espetinho No Ponto.
+                </span>
+              </label>
+
+              <!-- Google reCAPTCHA v2 (chave oficial de teste do Google por padrão; altere via VITE_RECAPTCHA_SITE_KEY) -->
+              <div class="pt-1 overflow-x-auto">
+                <div
+                  id="vip-recaptcha"
+                  class="g-recaptcha"
+                  data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"
+                  data-theme="dark"
+                ></div>
+              </div>
+
+              <p
+                id="vip-form-error"
+                role="alert"
+                class="hidden text-xs font-semibold text-fogo-orange bg-fogo-red/15 border border-fogo-red/40 rounded-xl px-4 py-3"
+              ></p>
+
+              <button
+                type="submit"
+                data-magnetic
+                class="w-full bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg py-4 rounded-xl shadow-fogo whitespace-nowrap transition-all active:scale-95"
+              >
+                Quero Meu Cupom VIP
+              </button>
+            </form>
+
+            <!-- Estado de Sucesso Clube VIP -->
+            <div id="vip-form-success" class="hidden text-center py-6 space-y-5">
+              <div class="w-16 h-16 mx-auto rounded-2xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-emerald-400">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-impact uppercase text-3xl text-white tracking-wide mb-2">
+                  BEM-VINDO À BRASA, <span id="vip-success-name" class="text-ambar-gold">VIP</span>!
+                </h3>
+                <p class="text-sm text-texto-secundario max-w-md mx-auto">
+                  Seu cadastro foi confirmado! Use o cupom de boas-vindas abaixo (já pré-aplicado no seu carrinho) para ganhar <strong class="text-white">15% OFF</strong>:
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-3 bg-brasa-dark/85 border border-ambar/45 rounded-2xl px-6 py-3.5">
+                <span class="font-impact text-2xl tracking-widest text-ambar-gold">VIPBRASA15</span>
+                <button
+                  type="button"
+                  id="vip-copy-code-btn"
+                  class="bg-ambar-gold hover:bg-ambar text-texto-escuro font-bold text-xs uppercase tracking-wider px-3.5 py-2 rounded-lg whitespace-nowrap"
+                >
+                  Copiar
+                </button>
+              </div>
+              <div class="pt-2">
+                <a
+                  id="vip-whatsapp-save-link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                  class="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm px-6 py-3.5 rounded-xl whitespace-nowrap transition-colors"
+                >
+                  Salvar Nosso Contato no WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== RODAPÉ (FOOTER) ==================== -->
+  <footer class="bg-[#deccb2] border-t border-texto-escuro/15 py-14 text-texto-escuro">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center gap-5">
+      <p class="text-sm text-texto-mutedLight font-medium max-w-xl">
+        <strong class="font-impact tracking-wide text-texto-escuro">ESPETINHO <span class="text-fogo-red">NO PONTO</span></strong> — Churrasco artesanal na brasa, entregue quentinho na sua porta.
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-bold text-texto-escuro/85">
+        <a href="#cardapio" class="hover:text-fogo-red transition-colors whitespace-nowrap">Cardápio</a>
+        <span class="text-texto-escuro/35" aria-hidden="true">•</span>
+        <a href="#combos" class="hover:text-fogo-red transition-colors whitespace-nowrap">Combos</a>
+        <span class="text-texto-escuro/35" aria-hidden="true">•</span>
+        <a href="#agendamento" class="hover:text-fogo-red transition-colors whitespace-nowrap">Agendar Entrega</a>
+        <span class="text-texto-escuro/35" aria-hidden="true">•</span>
+        <a href="#delivery" class="hover:text-fogo-red transition-colors whitespace-nowrap">Política de Entrega</a>
+        <span class="text-texto-escuro/35" aria-hidden="true">•</span>
+        <a href="/privacidade.html" class="hover:text-fogo-red transition-colors whitespace-nowrap">Política de Privacidade (LGPD)</a>
+        <span class="text-texto-escuro/35" aria-hidden="true">•</span>
+        <button type="button" data-whatsapp-quick class="hover:text-fogo-red transition-colors whitespace-nowrap">Fale Conosco</button>
+      </div>
+      <p class="text-xs text-texto-mutedLight/80 font-medium">© 2026 Espetinho No Ponto. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== BARRA FLUTUANTE MOBILE DO CARRINHO ==================== -->
+  <div id="mobile-cart-bar" class="fixed bottom-0 inset-x-0 z-30 md:hidden bg-brasa-dark/95 backdrop-blur-md border-t border-ambar/40 p-3 hidden">
+    <button
+      type="button"
+      data-open-cart
+      class="w-full bg-fogo-red hover:bg-fogo-orange text-white rounded-xl px-4 py-3 flex items-center justify-between shadow-fogo font-bold text-sm"
+    >
+      <span class="flex items-center gap-2.5">
+        <span id="mobile-cart-count" class="bg-ambar-gold text-texto-escuro text-xs font-extrabold w-6 h-6 rounded-full inline-flex items-center justify-center">0</span>
+        <span class="whitespace-nowrap">Ver Pedido na Brasa</span>
+      </span>
+      <span id="mobile-cart-total" class="font-impact text-lg tracking-wide whitespace-nowrap">R$ 0,00</span>
+    </button>
+  </div>
+
+  <!-- ==================== MODAL: QUAL O PONTO DA CARNE? (GLASSMORPHISM) ==================== -->
+  <div
+    id="doneness-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="doneness-modal-title"
+  >
+    <div data-modal-panel class="glass-dark rounded-3xl max-w-md w-full p-6 sm:p-7">
+      <div class="flex items-start justify-between gap-3 mb-5">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-ambar-gold">Obrigatório para bovinos</span>
+          <h3 id="doneness-modal-title" class="font-impact uppercase text-2xl text-white tracking-wide mt-0.5">
+            Qual o ponto da carne?
+          </h3>
+          <p id="doneness-item-name" class="text-sm text-texto-secundario mt-1"></p>
+        </div>
+        <button
+          type="button"
+          id="doneness-close-btn"
+          class="text-white/60 hover:text-white text-xl font-bold p-1"
+          aria-label="Fechar modal"
+        >✕</button>
+      </div>
+
+      <div id="doneness-options" class="space-y-2.5 mb-5"></div>
+
+      <div class="mb-5">
+        <label for="doneness-quick-note" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+          Observação rápida (opcional)
+        </label>
+        <input
+          id="doneness-quick-note"
+          type="text"
+          placeholder="Ex: Pouco sal, sem gordura..."
+          class="w-full bg-brasa-dark/75 border border-white/15 rounded-xl px-3.5 py-2.5 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+        />
+      </div>
+
+      <button
+        type="button"
+        id="doneness-confirm-btn"
+        class="w-full bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg py-3.5 rounded-xl shadow-fogo whitespace-nowrap transition-all active:scale-95"
+      >
+        Adicionar à Sacola
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== CARRINHO LATERAL (DRAWER GLASSMORPHISM) ==================== -->
+  <div id="cart-overlay" class="fixed inset-0 bg-black/75 backdrop-blur-sm z-50 hidden"></div>
+
+  <aside
+    id="cart-drawer"
+    class="fixed top-0 right-0 h-full w-full max-w-md glass-dark border-l border-ambar/25 z-50 hidden flex flex-col"
+    aria-label="Carrinho de Pedidos"
+  >
+    <!-- Topo do Drawer -->
+    <div class="px-5 py-4 border-b border-white/10 bg-brasa-dark/80">
+      <div class="flex items-center justify-between mb-3.5">
+        <h3 id="cart-drawer-title" class="font-impact uppercase text-2xl text-white tracking-wide">
+          Seu Pedido na Brasa (0 itens)
+        </h3>
+        <button
+          type="button"
+          id="cart-close-btn"
+          class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors"
+          aria-label="Fechar carrinho"
+        >✕</button>
+      </div>
+
+      <!-- Barra de Progresso de Frete Grátis (Meta R$ 80,00) -->
+      <div class="bg-brasa-mid/80 rounded-xl p-3 border border-white/10">
+        <p id="free-shipping-text" class="flex items-center gap-1.5 text-xs font-semibold text-ambar-gold mb-2">
+          <svg class="w-4 h-4 text-ambar-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c.5 3-2 5-2 8a4 4 0 0 0 8 0c0-2.5-1.5-4.5-1.5-6.5 2 1.5 3.5 4 3.5 6.5a8 8 0 1 1-16 0c0-3 2-6 5-8" />
+          </svg>
+          <span>Faltam só R$ 80,00 para ganhar Frete Grátis!</span>
+        </p>
+        <div class="w-full h-2 bg-brasa-dark rounded-full overflow-hidden">
+          <div
+            id="free-shipping-bar"
+            class="h-full bg-gradient-to-r from-fogo-red to-ambar-gold rounded-full transition-all duration-300"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Toggle Entrega Agora vs Agendar Horário -->
+      <div class="mt-3 flex gap-1.5 bg-brasa-dark/90 p-1 rounded-xl border border-white/10">
+        <button type="button" id="cart-mode-now">Entrega Agora (30–45 min)</button>
+        <button type="button" id="cart-mode-scheduled">Agendar Horário</button>
+      </div>
+
+      <!-- Badge Dourado de Agendamento Sincronizado -->
+      <div
+        id="cart-schedule-badge"
+        class="hidden mt-2.5 items-center justify-between gap-2 bg-ambar/15 border border-ambar-gold/45 text-ambar-gold text-xs font-bold px-3 py-2 rounded-xl"
+      >
+        <span id="cart-schedule-badge-text" class="inline-flex items-center gap-1.5"></span>
+        <button type="button" id="cart-clear-schedule" class="text-white/70 hover:text-white text-xs underline whitespace-nowrap">
+          Alterar
+        </button>
+      </div>
+    </div>
+
+    <!-- Corpo Scrollável -->
+    <div class="flex-1 overflow-y-auto p-5 space-y-5">
+      <!-- Lista de Itens -->
+      <div id="cart-items-list" class="space-y-3"></div>
+
+      <!-- Upsell em 1 clique -->
+      <div class="bg-brasa-dark/60 border border-white/10 rounded-2xl p-4">
+        <p class="text-xs font-bold uppercase tracking-wider text-ambar-gold mb-3">
+          Vai bem com seu espetinho:
+        </p>
+        <div id="cart-upsells" class="space-y-2"></div>
+      </div>
+
+      <!-- Cupom -->
+      <div class="bg-brasa-dark/60 border border-white/10 rounded-2xl p-4">
+        <div class="flex gap-2">
+          <input
+            id="coupon-input"
+            type="text"
+            placeholder="Tem um cupom? Ex: BRASA10"
+            aria-label="Código do cupom"
+            class="flex-1 bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2 text-sm text-white uppercase placeholder:normal-case placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+          />
+          <button
+            type="button"
+            id="apply-coupon-btn"
+            class="bg-ambar-gold hover:bg-ambar text-texto-escuro font-bold text-sm px-4 py-2 rounded-xl whitespace-nowrap transition-colors"
+          >
+            Aplicar
+          </button>
+        </div>
+        <p id="coupon-feedback" class="text-xs mt-2 hidden"></p>
+      </div>
+
+      <!-- Dados do Cliente para Entrega -->
+      <div class="bg-brasa-dark/60 border border-white/10 rounded-2xl p-4 space-y-3.5">
+        <div>
+          <label for="customer-name" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+            Seu Nome *
+          </label>
+          <input
+            id="customer-name"
+            type="text"
+            placeholder="Como podemos te chamar?"
+            class="w-full bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2.5 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+          />
+        </div>
+
+        <div id="cart-address-wrap">
+          <label for="customer-address" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+            Endereço Completo *
+          </label>
+          <input
+            id="customer-address"
+            type="text"
+            placeholder="Rua, Nº, Bairro e Complemento"
+            class="w-full bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2.5 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+          />
+        </div>
+
+        <div>
+          <label for="payment-method" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+            Forma de Pagamento
+          </label>
+          <select
+            id="payment-method"
+            class="w-full bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2.5 text-sm text-white focus:outline-none focus:border-ambar-gold"
+          >
+            <option value="Pix">Pix</option>
+            <option value="Cartão na Entrega">Cartão na Entrega</option>
+            <option value="Dinheiro com Troco">Dinheiro com Troco</option>
+          </select>
+        </div>
+
+        <div id="payment-change-wrap" class="hidden">
+          <label for="payment-change" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+            Precisa de troco para quanto?
+          </label>
+          <input
+            id="payment-change"
+            type="text"
+            placeholder="Ex: R$ 100,00"
+            class="w-full bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2.5 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+          />
+        </div>
+
+        <div>
+          <label for="order-notes" class="block text-xs font-bold uppercase tracking-wider text-texto-secundario mb-1.5">
+            Observações
+          </label>
+          <textarea
+            id="order-notes"
+            rows="2"
+            placeholder="Ex: Sem cebola no vinagrete, capricha na farofa..."
+            class="w-full bg-brasa-mid/80 border border-white/15 rounded-xl px-3 py-2.5 text-sm text-white placeholder:text-texto-secundario/50 focus:outline-none focus:border-ambar-gold"
+          ></textarea>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rodapé Financeiro do Drawer -->
+    <div class="border-t border-white/10 bg-brasa-dark/90 p-5 space-y-3">
+      <div class="space-y-1 text-sm">
+        <div class="flex justify-between text-texto-secundario">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">R$ 0,00</span>
+        </div>
+        <div class="flex justify-between text-texto-secundario">
+          <span>Entrega</span>
+          <span id="cart-delivery-fee">R$ 8,00</span>
+        </div>
+        <div id="cart-discount-row" class="hidden justify-between text-emerald-400 font-semibold">
+          <span id="cart-discount-label">Cupom BRASA10 (-10%)</span>
+          <span id="cart-discount">- R$ 0,00</span>
+        </div>
+        <div class="flex justify-between items-baseline text-lg font-extrabold text-white pt-2 border-t border-white/10">
+          <span>Total</span>
+          <span id="cart-total" class="text-ambar-gold font-impact tracking-wide text-2xl">R$ 0,00</span>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="checkout-whatsapp-btn"
+        class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-impact uppercase tracking-wider text-lg py-3.5 rounded-xl shadow-lg whitespace-nowrap transition-all active:scale-95"
+      >
+        <span id="cta-whatsapp-text">Enviar Pedido no WhatsApp • R$ 0,00</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== MODAL WHATSAPP + SIMULAR RASTREIO ==================== -->
+  <div
+    id="whatsapp-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="whatsapp-modal-title"
+  >
+    <div data-modal-panel class="glass-dark rounded-3xl max-w-lg w-full p-6 sm:p-7">
+      <div class="flex items-center justify-between mb-3.5">
+        <h3 id="whatsapp-modal-title" class="font-impact uppercase text-2xl text-emerald-400 tracking-wide">
+          Pedido Pronto para WhatsApp
+        </h3>
+        <button
+          type="button"
+          id="whatsapp-close-btn"
+          class="text-white/60 hover:text-white text-xl font-bold"
+          aria-label="Fechar modal"
+        >✕</button>
+      </div>
+      <textarea
+        id="whatsapp-preview"
+        readonly
+        rows="11"
+        class="w-full bg-brasa-dark/90 border border-white/15 rounded-xl p-3.5 text-xs font-mono text-white/90 mb-4 focus:outline-none"
+      ></textarea>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3">
+        <button
+          type="button"
+          id="whatsapp-copy-btn"
+          class="bg-white/10 hover:bg-white/20 text-white font-bold py-3 rounded-xl text-sm whitespace-nowrap transition-colors"
+        >
+          Copiar Mensagem
+        </button>
+        <a
+          id="whatsapp-direct-link"
+          href="#"
+          target="_blank"
+          rel="noopener"
+          class="text-center bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl text-sm whitespace-nowrap transition-colors"
+        >
+          Abrir no WhatsApp
+        </a>
+      </div>
+      <button
+        type="button"
+        id="start-tracking-btn"
+        class="w-full inline-flex items-center justify-center gap-2 bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-base py-3.5 rounded-xl whitespace-nowrap transition-colors"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3c.5 3-2 5-2 8a4 4 0 0 0 8 0c0-2.5-1.5-4.5-1.5-6.5 2 1.5 3.5 4 3.5 6.5a8 8 0 1 1-16 0c0-3 2-6 5-8" />
+        </svg>
+        <span>Simular Acompanhamento do Pedido</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL ORDER TRACKER (4 ETAPAS) ==================== -->
+  <div
+    id="tracking-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="tracking-modal-title"
+  >
+    <div data-modal-panel class="glass-dark rounded-3xl max-w-md w-full p-6 sm:p-7">
+      <div class="text-center mb-5">
+        <span class="inline-block bg-emerald-500/20 text-emerald-400 text-xs font-extrabold uppercase tracking-widest px-3 py-1 rounded-full mb-2">
+          Acompanhamento em Tempo Real
+        </span>
+        <h3 id="tracking-modal-title" class="font-impact uppercase text-3xl text-white tracking-wide">
+          Status do Seu Pedido
+        </h3>
+        <p id="tracking-order-id" class="text-xs text-ambar-gold font-bold mt-1">Pedido #BRASA-4829</p>
+      </div>
+
+      <div class="space-y-3 mb-6">
+        <div id="track-step-1" class="flex items-start gap-3 p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/50">
+          <span class="w-7 h-7 rounded-full bg-emerald-500 text-texto-escuro font-extrabold flex items-center justify-center text-xs shrink-0 mt-0.5">1</span>
+          <div>
+            <p class="font-bold text-sm text-white">Pedido Confirmado</p>
+            <p class="text-xs text-texto-secundario">Recebemos seu pedido! Nossa equipe já está separando seus cortes.</p>
+          </div>
+        </div>
+
+        <div id="track-step-2" class="flex items-start gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10 opacity-45">
+          <span class="w-7 h-7 rounded-full bg-white/20 text-white font-extrabold flex items-center justify-center text-xs shrink-0 mt-0.5">2</span>
+          <div>
+            <p class="inline-flex items-center gap-1.5 font-bold text-sm text-white">
+              <span>Na Brasa</span>
+              <svg class="w-4 h-4 text-fogo-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c.5 3-2 5-2 8a4 4 0 0 0 8 0c0-2.5-1.5-4.5-1.5-6.5 2 1.5 3.5 4 3.5 6.5a8 8 0 1 1-16 0c0-3 2-6 5-8"/></svg>
+            </p>
+            <p class="text-xs text-texto-secundario">Seus espetinhos estão na grelha ganhando aquele sabor defumado.</p>
+          </div>
+        </div>
+
+        <div id="track-step-3" class="flex items-start gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10 opacity-45">
+          <span class="w-7 h-7 rounded-full bg-white/20 text-white font-extrabold flex items-center justify-center text-xs shrink-0 mt-0.5">3</span>
+          <div>
+            <p class="inline-flex items-center gap-1.5 font-bold text-sm text-white">
+              <span>Saiu para Entrega</span>
+              <svg class="w-4 h-4 text-ambar-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1m8-1a1 1 0 0 1-1 1H9m4-1V8a1 1 0 0 1 1-1h2.586a1 1 0 0 1 .707.293l3.414 3.414a1 1 0 0 1 .293.707V16a1 1 0 0 1-1 1h-1M5 17a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0m6 0a2 2 0 1 0 4 0m-4 0a2 2 0 1 1 4 0"/></svg>
+            </p>
+            <p class="text-xs text-texto-secundario">Embalado quentinho e a caminho! Já pode preparar o apetite.</p>
+          </div>
+        </div>
+
+        <div id="track-step-4" class="flex items-start gap-3 p-3.5 rounded-xl bg-white/5 border border-white/10 opacity-45">
+          <span class="w-7 h-7 rounded-full bg-white/20 text-white font-extrabold flex items-center justify-center text-xs shrink-0 mt-0.5">4</span>
+          <div>
+            <p class="inline-flex items-center gap-1.5 font-bold text-sm text-white">
+              <span>Entregue</span>
+              <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </p>
+            <p class="text-xs text-texto-secundario">Bom apetite! Se curtiu, marca a gente no Instagram @espetinhonoponto.</p>
+          </div>
+        </div>
+      </div>
+
+      <button
+        type="button"
+        id="tracking-close-btn"
+        class="w-full bg-fogo-red hover:bg-fogo-orange text-white font-impact uppercase tracking-wider text-lg py-3 rounded-xl whitespace-nowrap transition-colors"
+      >
+        Voltar ao Cardápio
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== CHATBOT FLUTUANTE (ASSISTENTE DA BRASA) ==================== -->
+  <div id="chatbot-root" class="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 flex flex-col items-end">
+    <!-- Janela do Chat em Glassmorphism -->
+    <section
+      id="chatbot-panel"
+      class="hidden mb-3.5 w-[calc(100vw-2rem)] sm:w-[390px] max-h-[72vh] glass-dark border-ambar/40 rounded-3xl overflow-hidden flex flex-col shadow-[0_24px_60px_rgba(0,0,0,0.68)]"
+      aria-label="Atendente virtual Espetinho No Ponto"
+    >
+      <!-- Cabeçalho do Chat -->
+      <header class="px-5 py-4 bg-brasa-dark/90 border-b border-white/10 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-2xl bg-fogo-red/20 border border-ambar/45 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5 text-ambar-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 8V4H8" />
+              <rect width="16" height="12" x="4" y="8" rx="3" />
+              <path d="M2 14h2" />
+              <path d="M20 14h2" />
+              <path d="M15 13v2" />
+              <path d="M9 13v2" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h3 class="font-impact uppercase tracking-wide text-base text-white leading-none truncate">
+              Atendente No Ponto
+            </h3>
+            <p id="chatbot-status-label" class="text-[11px] text-texto-secundario mt-1 truncate">
+              Brasa acesa agora • Responde na hora
+            </p>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          id="chatbot-close-btn"
+          class="p-2 rounded-xl bg-white/8 hover:bg-white/15 text-texto-secundario hover:text-white transition-colors shrink-0"
+          aria-label="Fechar assistente virtual"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </header>
+
+      <!-- Lista de Mensagens -->
+      <div id="chatbot-messages" class="flex-1 overflow-y-auto p-4 space-y-3.5 min-h-[240px] max-h-[340px]"></div>
+
+      <!-- Atalhos Rápidos -->
+      <div class="px-4 py-2.5 border-t border-white/10 bg-brasa-dark/55">
+        <div id="chatbot-quick-replies" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5"></div>
+      </div>
+
+      <!-- Input de Mensagem -->
+      <form id="chatbot-form" class="p-3.5 bg-brasa-dark/90 border-t border-white/10 flex items-center gap-2">
+        <input
+          id="chatbot-input"
+          type="text"
+          autocomplete="off"
+          placeholder="Pergunte sobre picanha, combos, frete..."
+          aria-label="Digite sua mensagem"
+          class="flex-1 bg-brasa-mid/90 border border-white/15 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder:text-texto-secundario/55 focus:outline-none focus:border-ambar-gold"
+        />
+        <button
+          type="submit"
+          class="w-10 h-10 rounded-xl bg-fogo-red hover:bg-fogo-orange text-white flex items-center justify-center shrink-0 shadow-fogo/60 transition-colors active:scale-95"
+          aria-label="Enviar mensagem"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <!-- Botão Flutuante de Abertura -->
+    <button
+      type="button"
+      id="chatbot-fab"
+      aria-expanded="false"
+      aria-controls="chatbot-panel"
+      aria-label="Abrir assistente virtual Espetinho No Ponto"
+      class="group relative inline-flex items-center gap-2.5 bg-fogo-red hover:bg-fogo-orange text-white pl-4 pr-4 sm:pr-5 py-3.5 rounded-full shadow-[0_14px_34px_rgba(238,54,9,0.5)] border border-amber-300/35 transition-all active:scale-95"
+    >
+      <svg class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 8V4H8" />
+        <rect width="16" height="12" x="4" y="8" rx="3" />
+        <path d="M2 14h2" />
+        <path d="M20 14h2" />
+        <path d="M15 13v2" />
+        <path d="M9 13v2" />
+      </svg>
+      <span class="hidden sm:inline font-impact uppercase tracking-wider text-sm whitespace-nowrap">
+        Ajuda na Brasa
+      </span>
+    </button>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-20 md:bottom-6 left-1/2 -translate-x-1/2 z-50 glass-dark border-ambar/60 text-white px-5 py-3 rounded-2xl shadow-2xl text-xs sm:text-sm font-semibold flex items-center gap-2.5 opacity-0 pointer-events-none transition-all duration-300 translate-y-4 max-w-[92vw]"
+  >
+    <span id="toast-icon" class="inline-flex items-center shrink-0"></span>
+    <span id="toast-message">Item foi pra sua sacola!</span>
+  </div>
+
+</body>
+</html>
